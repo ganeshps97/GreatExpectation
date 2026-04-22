@@ -1,0 +1,22 @@
+{
+  "data": {
+    "asset": {
+      "id": "218d3cc0-4736-49b9-a286-2dfb20e72100",
+      "name": "customers"
+    },
+    "batch_definition": {
+      "id": "a1d5d2da-3f48-43ef-a8df-593a90b7d7de",
+      "name": "customers_batch"
+    },
+    "datasource": {
+      "id": "5ec01d02-a175-4794-904a-10b1ef8b7f04",
+      "name": "my_pandas_source"
+    }
+  },
+  "id": "719cd90d-05ad-495a-8d0d-d2b767177b6a",
+  "name": "customers_validation",
+  "suite": {
+    "id": "4d43d139-0fe9-4dd5-ac9a-a794cd66c125",
+    "name": "customers_suite"
+  }
+}

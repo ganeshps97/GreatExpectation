@@ -1,0 +1,22 @@
+{
+  "data": {
+    "asset": {
+      "id": "489b8253-5e81-4a9b-bdbb-15ddeff72eae",
+      "name": "orders"
+    },
+    "batch_definition": {
+      "id": "f03d65f6-154e-4849-9188-a354c79949d0",
+      "name": "orders_batch"
+    },
+    "datasource": {
+      "id": "5ec01d02-a175-4794-904a-10b1ef8b7f04",
+      "name": "my_pandas_source"
+    }
+  },
+  "id": "01e4bbe9-c63b-4169-8feb-b5ac35a72f09",
+  "name": "orders_validation",
+  "suite": {
+    "id": "28560cf9-fb86-41f7-ae89-adfade78d90a",
+    "name": "orders_suite"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "expectations": [
+    {
+      "id": "b8ee23a0-7557-4bd8-91a8-ab8246a818f1",
+      "kwargs": {
+        "column": "email",
+        "regex": ".+@.+\\..+"
+      },
+      "meta": {},
+      "severity": "critical",
+      "type": "expect_column_values_to_match_regex"
+    },
+    {
+      "id": "c2ae49c3-a120-4c22-b7a1-47c15156e3a5",
+      "kwargs": {
+        "column": "age",
+        "max_value": 120.0,
+        "min_value": 18.0
+      },
+      "meta": {},
+      "severity": "critical",
+      "type": "expect_column_values_to_be_between"
+    }
+  ],
+  "id": "4d43d139-0fe9-4dd5-ac9a-a794cd66c125",
+  "meta": {
+    "great_expectations_version": "1.16.1"
+  },
+  "name": "customers_suite",
+  "notes": null
+}

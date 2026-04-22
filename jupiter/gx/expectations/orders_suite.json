@@ -1,0 +1,39 @@
+{
+  "expectations": [
+    {
+      "id": "4533a3d0-8275-4743-ab20-452a2ca61489",
+      "kwargs": {
+        "column": "order_id"
+      },
+      "meta": {},
+      "severity": "critical",
+      "type": "expect_column_to_exist"
+    },
+    {
+      "id": "9a3a6172-504f-4a0e-8af1-373c9756cf26",
+      "kwargs": {
+        "column": "order_id"
+      },
+      "meta": {},
+      "severity": "critical",
+      "type": "expect_column_values_to_not_be_null"
+    },
+    {
+      "id": "31fc8882-2d3f-4c7e-8bcc-62080eb3ba10",
+      "kwargs": {
+        "column": "amount",
+        "max_value": 5000,
+        "min_value": 0.0
+      },
+      "meta": {},
+      "severity": "critical",
+      "type": "expect_column_values_to_be_between"
+    }
+  ],
+  "id": "28560cf9-fb86-41f7-ae89-adfade78d90a",
+  "meta": {
+    "great_expectations_version": "1.16.1"
+  },
+  "name": "orders_suite",
+  "notes": null
+}
